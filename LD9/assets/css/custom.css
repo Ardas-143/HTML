@@ -1,0 +1,498 @@
+/* ==========================================================================
+   VILNIUS TECH – Skriptinis programavimas – 9 laboratorinis darbas (LD9)
+   Autorius: Ardas Liaukonis
+   Failas: assets/css/custom.css (nuskaitomas po main.css)
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@500;600;700;800&display=swap');
+
+/* --------------------------------------------------------------------------
+   PRIVALOMA UŽDUOTIS – 2 ir 6 PUNKTAI:
+   Šriftų šeima (Font-family), antraštės (h1-h6), pastraipos (p) ir kontrastas
+   -------------------------------------------------------------------------- */
+:root {
+  --default-font: "Inter", "Segoe UI", Roboto, sans-serif;
+  --heading-font: "Montserrat", "Raleway", sans-serif;
+  --nav-font: "Montserrat", "Poppins", sans-serif;
+  --background-color: #0b111e;
+  --surface-color: #131c31;
+  --default-color: #e2e8f0;
+  --heading-color: #f8fafc;
+  --accent-color: #38bdf8;
+  --contrast-color: #0b111e;
+}
+
+body {
+  font-family: var(--default-font);
+  background-color: var(--background-color);
+  color: var(--default-color);
+  line-height: 1.75;
+}
+
+/* 2.b. Antraščių (h1 - h6) stiliai: skirtingi dydžiai, storiai, spalvos ir tarpai */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--heading-font);
+  letter-spacing: -0.02em;
+  line-height: 1.3;
+}
+
+h1,
+.hero .hero-content h1 {
+  font-size: 3.25rem;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: -0.03em;
+  text-shadow: 0 4px 20px rgba(56, 189, 248, 0.25);
+}
+
+h2,
+.section-title h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #38bdf8;
+  letter-spacing: -0.02em;
+}
+
+h3,
+.resume .resume-item .resume-title,
+.services .service-content h3,
+.skills .skill-box h3 {
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: #7dd3fc;
+}
+
+h4,
+.resume .resume-item article h4,
+.portfolio .portfolio-card .portfolio-info h4 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #f1f5f9;
+}
+
+h5,
+.resume .resume-item article h5 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #38bdf8;
+}
+
+h6 {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #94a3b8;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+/* 2.c. Pastraipų (p) stiliaus atnaujinimas */
+p,
+.about .intro-content p,
+.services .service-content p,
+.portfolio .portfolio-card .portfolio-info p {
+  font-family: var(--default-font);
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #cbd5e1;
+  letter-spacing: 0.01em;
+  margin-bottom: 1.15rem;
+}
+
+.about .intro-content .lead {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: #f1f5f9;
+  border-left: 4px solid #38bdf8;
+  padding-left: 16px;
+}
+
+/* --------------------------------------------------------------------------
+   PRIVALOMA UŽDUOTIS – 3 PUNKTAS:
+   Mygtukai (.btn, button ir pseudo-klasės :hover, :active) bei nuorodos (a)
+   -------------------------------------------------------------------------- */
+
+/* 3.a. Mygtukų stilius */
+.btn,
+button.btn,
+.hero .hero-actions .btn.btn-primary,
+.portfolio .btn-primary,
+.contact .contact-form .btn,
+.about .intro-content .cta-group .btn-ghost {
+  background: linear-gradient(135deg, #0ea5e9 0%, #6366f1 100%);
+  color: #ffffff !important;
+  border: 2px solid rgba(255, 255, 255, 0.15);
+  border-radius: 14px;
+  padding: 13px 28px;
+  font-family: var(--heading-font);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  box-shadow: 0 8px 20px rgba(14, 165, 233, 0.3);
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.hero .hero-actions .btn.btn-outline {
+  background: rgba(56, 189, 248, 0.08);
+  color: #38bdf8 !important;
+  border: 2px solid #38bdf8;
+  border-radius: 14px;
+  padding: 13px 28px;
+  font-family: var(--heading-font);
+  font-weight: 600;
+}
+
+/* Mygtukų :hover pseudo-klasė */
+.btn:hover,
+button.btn:hover,
+.hero .hero-actions .btn.btn-primary:hover,
+.hero .hero-actions .btn.btn-outline:hover,
+.portfolio .btn-primary:hover,
+.contact .contact-form .btn:hover,
+.about .intro-content .cta-group .btn-ghost:hover {
+  background: linear-gradient(135deg, #38bdf8 0%, #818cf8 100%);
+  color: #ffffff !important;
+  border-color: #7dd3fc;
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: 0 14px 28px rgba(56, 189, 248, 0.45);
+}
+
+/* Mygtukų :active pseudo-klasė */
+.btn:active,
+button.btn:active,
+.hero .hero-actions .btn.btn-primary:active,
+.hero .hero-actions .btn.btn-outline:active,
+.portfolio .btn-primary:active,
+.contact .contact-form .btn:active,
+.about .intro-content .cta-group .btn-ghost:active {
+  transform: translateY(1px) scale(0.97);
+  box-shadow: 0 4px 10px rgba(14, 165, 233, 0.25);
+  background: linear-gradient(135deg, #0284c7 0%, #4f46e5 100%);
+}
+
+/* 3.b. Nuorodų (a) stilius */
+a {
+  color: #38bdf8;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+a:hover {
+  color: #a5f3fc;
+  text-shadow: 0 0 10px rgba(56, 189, 248, 0.4);
+}
+
+a:active {
+  color: #0284c7;
+}
+
+.services .service-link,
+.about .intro-content .cta-group .link-underline {
+  color: #38bdf8;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 8px;
+  background: rgba(56, 189, 248, 0.1);
+}
+
+.services .service-link:hover,
+.about .intro-content .cta-group .link-underline:hover {
+  color: #ffffff;
+  background: rgba(56, 189, 248, 0.25);
+}
+
+/* --------------------------------------------------------------------------
+   PRIVALOMA UŽDUOTIS – 4 PUNKTAS:
+   Elementų išdėstymas (Margin ir Padding) bei turinio blokų kraštinės,
+   užapvalinimai (Border Radius) ir šešėliai (Box Shadow)
+   -------------------------------------------------------------------------- */
+
+/* 4.a. Tarpų dydžio (Margin ir Padding) pakeitimas „Apie“, „Patirtis“, „Atlikti darbai“ skiltyse */
+#about.about.section {
+  padding: 85px 0 65px 0;
+  margin-bottom: 20px;
+}
+
+#skills.skills.section {
+  padding: 65px 0 90px 0;
+  margin-top: 15px;
+}
+
+#resume.resume.section {
+  padding: 90px 0;
+  margin-bottom: 30px;
+}
+
+#portfolio.portfolio.section {
+  padding: 85px 0 95px 0;
+  margin-bottom: 30px;
+}
+
+.resume .resume-item {
+  padding: 32px;
+  margin-bottom: 36px;
+}
+
+.portfolio .portfolio-card {
+  margin-bottom: 35px;
+  padding-bottom: 8px;
+}
+
+/* 4.b. Turinio blokų išvaizda kiekvienoje sekcijoje (Border, Border Radius, Box Shadow) */
+.about .intro-content,
+.skills .skill-box,
+.resume .resume-item,
+.services .service-item,
+.portfolio .portfolio-card,
+.contact .info-box,
+.contact .contact-form {
+  background-color: #131c31;
+  border: 1px solid rgba(56, 189, 248, 0.24);
+  border-radius: 20px;
+  box-shadow: 0 12px 32px rgba(2, 8, 23, 0.65);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.about .intro-content {
+  padding: 36px;
+}
+
+.skills .skill-box:hover,
+.resume .resume-item:hover,
+.services .service-item:hover,
+.portfolio .portfolio-card:hover {
+  border-color: rgba(56, 189, 248, 0.65);
+  box-shadow: 0 18px 40px rgba(14, 165, 233, 0.22);
+  transform: translateY(-6px);
+}
+
+/* --------------------------------------------------------------------------
+   PRIVALOMA UŽDUOTIS – 5 PUNKTAS:
+   2-jų (ir 3-io papildomo) pasirinktų svetainės komponentų stiliaus atnaujinimas
+   (kiekvienam pakeistos >3 CSS savybės)
+   -------------------------------------------------------------------------- */
+
+/* 1 KOMPONENTAS: Navigacijos juosta (.header ir .navmenu) */
+.header {
+  background: rgba(11, 17, 30, 0.88) !important;
+  backdrop-filter: blur(14px);
+  border-bottom: 2px solid rgba(56, 189, 248, 0.3);
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.5);
+  padding: 18px 0;
+}
+
+@media (min-width: 1200px) {
+  .navmenu > ul > li > a {
+    padding: 8px 16px;
+    border-radius: 10px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+  }
+
+  .navmenu > ul > li > a.active,
+  .navmenu > ul > li > a:hover {
+    background: rgba(56, 189, 248, 0.15);
+    color: #38bdf8;
+    box-shadow: inset 0 0 0 1px rgba(56, 189, 248, 0.35);
+  }
+}
+
+/* 2 KOMPONENTAS: Progreso juostos (.progress ir .progress-bar) */
+.skills .skill-box .progress,
+.resume .skill-item .progress {
+  height: 14px;
+  background-color: rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  border-radius: 999px;
+  padding: 2px;
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+.skills .skill-box .progress .progress-bar,
+.resume .skill-item .progress .progress-bar {
+  background: linear-gradient(90deg, #06b6d4 0%, #3b82f6 50%, #8b5cf6 100%);
+  border-radius: 999px;
+  box-shadow: 0 0 12px rgba(56, 189, 248, 0.6);
+}
+
+/* 3 KOMPONENTAS: „Į viršų“ mygtukas (.scroll-top) */
+.scroll-top {
+  background: linear-gradient(135deg, #0ea5e9 0%, #6366f1 100%);
+  width: 50px;
+  height: 50px;
+  border-radius: 14px;
+  border: 2px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 8px 24px rgba(14, 165, 233, 0.45);
+}
+
+.scroll-top:hover {
+  transform: translateY(-5px) rotate(5deg);
+  box-shadow: 0 12px 30px rgba(56, 189, 248, 0.7);
+}
+
+/* --------------------------------------------------------------------------
+   PAPILDOMA UŽDUOTIS (4 BALAI) – 1 PUNKTAS:
+   8 LD sukurtų dviejų sąrašų (ul ir ol) bei įdėtinio sąrašo (Nested List) stilius
+   naudojant CSS pseudo-elementus (::before) ir skaitiklius (Counters)
+   -------------------------------------------------------------------------- */
+
+/* 1.a. Nenumeruotas sąrašas (ul) su CSS pseudo-elementais ::before */
+.services .service-content ul {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 0;
+}
+
+.services .service-content > ul > li {
+  position: relative;
+  padding: 10px 14px 10px 44px;
+  margin-bottom: 10px;
+  background: rgba(15, 23, 42, 0.55);
+  border-radius: 12px;
+  border: 1px solid rgba(56, 189, 248, 0.18);
+  color: #e2e8f0;
+}
+
+.services .service-content > ul > li::before {
+  content: "✦";
+  position: absolute;
+  left: 12px;
+  top: 10px;
+  width: 24px;
+  height: 24px;
+  background: linear-gradient(135deg, #0ea5e9, #6366f1);
+  color: #ffffff;
+  font-size: 0.85rem;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 3px 10px rgba(14, 165, 233, 0.4);
+}
+
+/* 1.a. Numeruotas sąrašas (ol) naudojant CSS skaitiklius (Counters) */
+.services .service-content > ol {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 0;
+  counter-reset: paslaugu-skaitiklis;
+}
+
+.services .service-content > ol > li {
+  position: relative;
+  counter-increment: paslaugu-skaitiklis;
+  padding: 10px 14px 10px 52px;
+  margin-bottom: 10px;
+  background: rgba(15, 23, 42, 0.55);
+  border-radius: 12px;
+  border: 1px solid rgba(99, 102, 241, 0.25);
+  color: #e2e8f0;
+}
+
+.services .service-content > ol > li::before {
+  content: counter(paslaugu-skaitiklis, decimal-leading-zero);
+  position: absolute;
+  left: 12px;
+  top: 10px;
+  width: 30px;
+  height: 26px;
+  background: linear-gradient(135deg, #6366f1, #0ea5e9);
+  color: #ffffff;
+  font-family: var(--heading-font);
+  font-size: 0.8rem;
+  font-weight: 700;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 3px 10px rgba(99, 102, 241, 0.4);
+}
+
+/* 1.b. Atskiras stilius įdėtiniam sąrašui (Nested List: ul ul ir ol ul) */
+.services .service-content ul ul,
+.services .service-content ol ul {
+  list-style: none;
+  margin-top: 10px;
+  padding: 10px 14px;
+  background: rgba(56, 189, 248, 0.08);
+  border-left: 3px solid #38bdf8;
+  border-radius: 0 10px 10px 0;
+}
+
+.services .service-content ul ul li,
+.services .service-content ol ul li {
+  position: relative;
+  padding: 5px 0 5px 24px;
+  font-size: 0.94rem;
+  color: #bae6fd;
+  border-bottom: 1px dashed rgba(56, 189, 248, 0.2);
+}
+
+.services .service-content ul ul li:last-child,
+.services .service-content ol ul li:last-child {
+  border-bottom: none;
+}
+
+.services .service-content ul ul li::before,
+.services .service-content ol ul li::before {
+  content: "▸";
+  position: absolute;
+  left: 4px;
+  top: 4px;
+  color: #38bdf8;
+  font-weight: 700;
+}
+
+/* --------------------------------------------------------------------------
+   PAPILDOMA UŽDUOTIS (4 BALAI) – 2 PUNKTAS:
+   8 LD sukurtos paslaugų lentelės stiliaus atnaujinimas
+   -------------------------------------------------------------------------- */
+
+.services table.table {
+  border-collapse: separate;
+  border-spacing: 0;
+  width: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  box-shadow: 0 14px 34px rgba(2, 8, 23, 0.7);
+  margin-top: 10px;
+}
+
+/* 2.a. Antraštinės eilutės (thead) išskirtinis stilius */
+.services table.table thead tr th {
+  background: linear-gradient(135deg, #0284c7 0%, #4f46e5 100%) !important;
+  color: #ffffff !important;
+  font-family: var(--heading-font);
+  font-size: 1.05rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  border: none;
+  border-bottom: 3px solid #38bdf8;
+}
+
+/* 2.c. Vienodi lentelės langelių vidiniai tarpai (Cell Padding) ir turinio lygiavimas centre */
+.services table.table th,
+.services table.table td {
+  padding: 18px 24px !important;
+  text-align: center !important;
+  vertical-align: middle !important;
+  border-color: rgba(56, 189, 248, 0.15);
+}
+
+/* 2.b. „Zebra“ stilius (pakaitomis skirtingos eilučių spalvos) ir eilutės :hover efektas */
+.services table.table tbody tr:nth-child(odd) td {
+  background-color: #131c31 !important;
+  color: #e2e8f0 !important;
+}
+
+.services table.table tbody tr:nth-child(even) td {
+  background-color: #1a2744 !important;
+  color: #f1f5f9 !important;
+}
+
+.services table.table tbody tr:hover td {
+  background-color: rgba(56, 189, 248, 0.22) !important;
+  color: #ffffff !important;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
