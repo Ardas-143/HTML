@@ -767,10 +767,7 @@ a:active {
   0% {
     background-position: 0% 50%;
   }
-  33% {
-    background-position: 50% 100%;
-  }
-  66% {
+  50% {
     background-position: 100% 50%;
   }
   100% {
@@ -779,9 +776,9 @@ a:active {
 }
 
 #services.services.section {
-  background: linear-gradient(-45deg, #0b111e, #10254a, #1d1647, #0b2e44, #0f172a);
-  background-size: 400% 400%;
-  animation: servicesGradientShift 12s ease infinite;
+  background: linear-gradient(-45deg, #0b1120, #0c4a6e, #312e81, #4c1d95, #0e7490) !important;
+  background-size: 300% 300% !important;
+  animation: servicesGradientShift 6s ease-in-out infinite !important;
 }
 
 /* --------------------------------------------------------------------------
