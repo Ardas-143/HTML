@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f2942"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </linearGradient>
+  </defs>
+  <!-- Foninis apskritimas (2 lygis - Praktikantas) -->
+  <circle cx="100" cy="100" r="96" fill="url(#bg2)" stroke="#38bdf8" stroke-width="5"/>
+  <!-- Mėlynas programuotojo džemperis su užtrauktuku -->
+  <path d="M40 192 C40 146 66 132 100 132 C134 132 160 146 160 192 Z" fill="#0284c7"/>
+  <path d="M88 134 L100 156 L112 134" fill="#e0f2fe"/>
+  <!-- Kaklas -->
+  <rect x="86" y="114" width="28" height="24" rx="10" fill="#f1c29b"/>
+  <!-- Ausys -->
+  <circle cx="56" cy="92" r="9" fill="#f1c29b"/>
+  <circle cx="144" cy="92" r="9" fill="#f1c29b"/>
+  <!-- Veidas -->
+  <ellipse cx="100" cy="88" rx="44" ry="48" fill="#fbd3b0"/>
+  <!-- Plaukai -->
+  <path d="M55 82 C55 44 76 34 100 34 C126 34 145 46 145 82 C138 66 122 56 100 56 C78 56 62 66 55 82 Z" fill="#1e1b18"/>
+  <!-- Akys -->
+  <circle cx="83" cy="88" r="5" fill="#1e293b"/>
+  <circle cx="117" cy="88" r="5" fill="#1e293b"/>
+  <circle cx="84.5" cy="86.5" r="1.5" fill="#ffffff"/>
+  <circle cx="118.5" cy="86.5" r="1.5" fill="#ffffff"/>
+  <!-- Naujas aksesuaras (2 lygis): Stilingi akiniai -->
+  <rect x="68" y="79" width="28" height="19" rx="6" fill="rgba(56,189,248,0.18)" stroke="#0f172a" stroke-width="3"/>
+  <rect x="104" y="79" width="28" height="19" rx="6" fill="rgba(56,189,248,0.18)" stroke="#0f172a" stroke-width="3"/>
+  <line x1="96" y1="88" x2="104" y2="88" stroke="#0f172a" stroke-width="3"/>
+  <!-- Antakiai -->
+  <path d="M73 74 Q83 70 92 74" stroke="#1e1b18" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M108 74 Q117 70 127 74" stroke="#1e1b18" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- Draugiška šypsena -->
+  <path d="M85 110 Q100 122 115 110" stroke="#9a5b42" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <!-- Lygio ženklelis -->
+  <rect x="66" y="160" width="68" height="22" rx="11" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="100" y="175" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#7dd3fc" text-anchor="middle">LVL 2</text>
+</svg>

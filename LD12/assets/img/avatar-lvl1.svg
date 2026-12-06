@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+  </defs>
+  <!-- Foninis apskritimas (1 lygis - Pradedantysis) -->
+  <circle cx="100" cy="100" r="96" fill="url(#bg1)" stroke="#64748b" stroke-width="5"/>
+  <!-- Paprastas pilkas džemperis -->
+  <path d="M40 192 C40 146 66 132 100 132 C134 132 160 146 160 192 Z" fill="#475569"/>
+  <!-- Kaklas -->
+  <rect x="86" y="114" width="28" height="24" rx="10" fill="#f1c29b"/>
+  <!-- Ausys -->
+  <circle cx="56" cy="92" r="9" fill="#f1c29b"/>
+  <circle cx="144" cy="92" r="9" fill="#f1c29b"/>
+  <!-- Veidas (tas pats personažas visuose lygiuose) -->
+  <ellipse cx="100" cy="88" rx="44" ry="48" fill="#fbd3b0"/>
+  <!-- Plaukai -->
+  <path d="M55 82 C55 44 76 34 100 34 C126 34 145 46 145 82 C138 66 122 56 100 56 C78 56 62 66 55 82 Z" fill="#1e1b18"/>
+  <!-- Akys (neutralios, susikaupusios) -->
+  <circle cx="83" cy="88" r="5" fill="#1e293b"/>
+  <circle cx="117" cy="88" r="5" fill="#1e293b"/>
+  <circle cx="84.5" cy="86.5" r="1.5" fill="#ffffff"/>
+  <circle cx="118.5" cy="86.5" r="1.5" fill="#ffffff"/>
+  <!-- Antakiai -->
+  <path d="M74 78 Q83 75 91 78" stroke="#1e1b18" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M109 78 Q117 75 126 78" stroke="#1e1b18" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- Neutrali švelni šypsena -->
+  <path d="M89 112 Q100 116 111 112" stroke="#9a5b42" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- Lygio ženklelis -->
+  <rect x="66" y="160" width="68" height="22" rx="11" fill="#334155" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="100" y="175" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#e2e8f0" text-anchor="middle">LVL 1</text>
+</svg>

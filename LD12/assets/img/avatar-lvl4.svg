@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="bg4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#312e81"/>
+      <stop offset="50%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <!-- Foninis švytintis apskritimas (4 lygis - Profesionalas) -->
+  <circle cx="100" cy="100" r="96" fill="url(#bg4)" stroke="url(#gold)" stroke-width="6"/>
+  <!-- Žvaigždutės fone -->
+  <text x="34" y="54" font-size="18" fill="#fde047">✦</text>
+  <text x="154" y="56" font-size="18" fill="#fde047">✦</text>
+  <text x="28" y="132" font-size="14" fill="#7dd3fc">✦</text>
+  <text x="162" y="128" font-size="14" fill="#7dd3fc">✦</text>
+  <!-- Prabangus kostiumas su auksiniais atlapais -->
+  <path d="M36 192 C36 144 65 130 100 130 C135 130 164 144 164 192 Z" fill="#0f172a" stroke="#f59e0b" stroke-width="2"/>
+  <polygon points="82,132 100,166 118,132" fill="#ffffff"/>
+  <polygon points="95,136 105,136 108,162 100,172 92,162" fill="url(#gold)"/>
+  <!-- Kaklas -->
+  <rect x="86" y="114" width="28" height="24" rx="10" fill="#f1c29b"/>
+  <!-- Ausys -->
+  <circle cx="56" cy="92" r="9" fill="#f1c29b"/>
+  <circle cx="144" cy="92" r="9" fill="#f1c29b"/>
+  <!-- Veidas -->
+  <ellipse cx="100" cy="90" rx="44" ry="47" fill="#fbd3b0"/>
+  <!-- Plaukai -->
+  <path d="M55 84 C55 46 76 36 100 36 C126 36 145 48 145 84 C138 68 122 58 100 58 C78 58 62 68 55 84 Z" fill="#1e1b18"/>
+  <!-- Auksinė profesionalo karūna (4 lygis) -->
+  <polygon points="68,46 74,20 88,36 100,14 112,36 126,20 132,46" fill="url(#gold)" stroke="#fef08a" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="100" cy="36" r="4" fill="#38bdf8"/>
+  <!-- Holografiniai VR/AI akiniai -->
+  <rect x="64" y="79" width="72" height="20" rx="10" fill="rgba(14,165,233,0.75)" stroke="url(#gold)" stroke-width="3"/>
+  <line x1="74" y1="86" x2="94" y2="86" stroke="#e0f2fe" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="108" y1="86" x2="124" y2="86" stroke="#e0f2fe" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Pergalinga šypsena -->
+  <path d="M82 110 Q100 127 118 110 Z" fill="#ffffff" stroke="#7c3f2c" stroke-width="2.5"/>
+  <!-- Lygio ženklelis -->
+  <rect x="60" y="160" width="80" height="24" rx="12" fill="url(#gold)" stroke="#fef08a" stroke-width="1.5"/>
+  <text x="100" y="176" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#0f172a" text-anchor="middle">LVL 4 PRO</text>
+</svg>

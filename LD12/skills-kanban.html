@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="lt">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Mano CV - Kompetencijų pažanga</title>
+  <meta name="author" content="Ardas Liaukonis">
+  <meta name="description" content="Ardas Liaukonis CV puslapis - Interaktyvus kompetencijų pažangos modulis">
+  <meta name="keywords" content="AI Engineer, Skill Kanban, Kompetencijos, XP, CV">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+  <link href="assets/css/custom.css" rel="stylesheet">
+</head>
+
+<body class="kanban-page">
+
+  <header id="header" class="header d-flex align-items-center light-background sticky-top">
+    <div class="container position-relative d-flex align-items-center justify-content-between">
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html">Pagrindinis</a></li>
+          <li><a href="about.html">Apie</a></li>
+          <li><a href="resume.html">Patirtis</a></li>
+          <li><a href="services.html">Paslaugos</a></li>
+          <li><a href="portfolio.html">Darbai</a></li>
+          <li><a href="skills-kanban.html" class="active">Pažanga</a></li>
+          <li><a href="contact.html">Kontaktai</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <div class="header-social-links">
+        <a href="#" class="twitter"><i class="bi bi-twitter-x"></i></a>
+        <a href="#" class="facebook"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="instagram"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="linkedin"><i class="bi bi-linkedin"></i></a>
+      </div>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- 12 LD: Interaktyvus vartotojo kompetencijų pažangos modulis -->
+    <section id="skill-progress-module" class="skill-module section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Kompetencijų pažanga</h2>
+        <p>Interaktyvi AI inžinieriaus įgūdžių progreso lenta (Skill Kanban) su patirties taškų (XP), lygių, rangų, avataro ir pasiekimų sistema.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <!-- 4, 5, 6, 7 punktai: Vartotojo profilis, lygis, XP juosta ir statistika -->
+        <div class="row g-4 mb-5">
+
+          <!-- Profilio kortelė su SVG avataru, XP, lygiu ir progreso juosta -->
+          <div class="col-lg-7">
+            <div class="kanban-panel h-100">
+              <div class="d-flex flex-column flex-sm-row align-items-center gap-4">
+                <div class="avatar-wrapper text-center">
+                  <img id="userLevelAvatar" src="assets/img/avatar-lvl1.svg" alt="Vartotojo lygio personažas" width="130" height="130" class="level-avatar">
+                  <div class="mt-2">
+                    <span id="currentLevelBadge" class="level-pill">1 lygis</span>
+                  </div>
+                </div>
+
+                <div class="flex-grow-1 w-100">
+                  <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+                    <h3 class="mb-0">Rangas: <span id="currentRank" class="rank-highlight">Pradedantysis</span></h3>
+                    <span class="xp-total-badge"><i class="bi bi-lightning-charge-fill"></i> <span id="totalXpValue">0</span> XP</span>
+                  </div>
+
+                  <p id="xpNextLevelInfo" class="mb-2 small">Progresas iki kito lygio: 0 / 50 XP</p>
+
+                  <!-- 5 punktas: Patirties taškų progreso juosta -->
+                  <div class="xp-progress-track">
+                    <div id="xpProgressBar" class="xp-progress-fill" role="progressbar" style="width: 0%;" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+                  </div>
+                  <div class="d-flex justify-content-between mt-1 small xp-progress-labels">
+                    <span id="xpLevelMinLabel">0 XP</span>
+                    <strong id="xpProgressPercentLabel">0%</strong>
+                    <span id="xpLevelMaxLabel">50 XP</span>
+                  </div>
+
+                  <div class="mt-3">
+                    <button type="button" id="resetKanbanBtn" class="btn btn-sm btn-clear">
+                      <i class="bi bi-arrow-counterclockwise"></i> Atstatyti pradines būsenas
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 6 punktas: Vartotojo įgūdžių pažangos statistika -->
+          <div class="col-lg-5">
+            <div class="kanban-panel h-100 d-flex flex-column justify-content-center">
+              <h3 class="mb-3"><i class="bi bi-bar-chart-fill me-2"></i>Pažangos statistika</h3>
+              <div class="row g-3 text-center">
+                <div class="col-4">
+                  <div class="stat-tile">
+                    <span id="statTotalSkills" class="stat-number">0</span>
+                    <span class="stat-label">Iš viso įgūdžių</span>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="stat-tile">
+                    <span id="statCompletedSkills" class="stat-number">0</span>
+                    <span class="stat-label">Atlikta įgūdžių</span>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="stat-tile">
+                    <span id="statCompletionPercent" class="stat-number">0%</span>
+                    <span class="stat-label">Atlikta (%)</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- 2 ir 3 punktai: Įgūdžių progreso lenta (Skill Kanban) – kortelės generuojamos dinamiškai per JS -->
+        <div class="row g-4 mb-5">
+
+          <div class="col-lg-4">
+            <div class="kanban-column kanban-col-planned h-100">
+              <div class="kanban-column-header">
+                <h4><i class="bi bi-clock-history me-2"></i>Planuojama</h4>
+                <span id="countPlanuojama" class="col-count">0</span>
+              </div>
+              <div id="colPlanuojama" class="kanban-cards-list"></div>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="kanban-column kanban-col-learning h-100">
+              <div class="kanban-column-header">
+                <h4><i class="bi bi-journal-code me-2"></i>Mokomasi</h4>
+                <span id="countMokomasi" class="col-count">0</span>
+              </div>
+              <div id="colMokomasi" class="kanban-cards-list"></div>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="kanban-column kanban-col-done h-100">
+              <div class="kanban-column-header">
+                <h4><i class="bi bi-check-circle-fill me-2"></i>Atlikta</h4>
+                <span id="countAtlikta" class="col-count">0</span>
+              </div>
+              <div id="colAtlikta" class="kanban-cards-list"></div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Papildoma 2 užduotis: Pasiekimų sistema (Achievements) -->
+        <div class="row">
+          <div class="col-12">
+            <div class="kanban-panel">
+              <h3 class="mb-4"><i class="bi bi-trophy-fill me-2"></i>Pasiekimai (Achievements)</h3>
+              <div class="row g-4">
+
+                <div class="col-md-4">
+                  <div id="achExplorer" class="achievement-card locked">
+                    <div class="achievement-icon">
+                      <i class="bi bi-lock-fill"></i>
+                    </div>
+                    <div class="achievement-info">
+                      <h4>Įgūdžių atradėjas</h4>
+                      <p>Atrakinamas atlikus bent 1 įgūdį.</p>
+                      <span class="achievement-status">Neatrakintas</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-4">
+                  <div id="achMaster" class="achievement-card locked">
+                    <div class="achievement-icon">
+                      <i class="bi bi-lock-fill"></i>
+                    </div>
+                    <div class="achievement-info">
+                      <h4>Įgūdžių meistras</h4>
+                      <p>Atrakinamas atlikus bent 4 įgūdžius.</p>
+                      <span class="achievement-status">Neatrakintas</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-4">
+                  <div id="achExpert" class="achievement-card locked">
+                    <div class="achievement-icon">
+                      <i class="bi bi-lock-fill"></i>
+                    </div>
+                    <div class="achievement-info">
+                      <h4>Įgūdžių ekspertas</h4>
+                      <p>Atrakinamas pasiekus 4 lygį (≥ 300 XP).</p>
+                      <span class="achievement-status">Neatrakintas</span>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Skill Progress Module -->
+
+  </main>
+
+  <footer id="footer" class="footer">
+
+    <div class="container">
+      <div class="copyright text-center ">
+        <p>© <span>Copyright</span> <strong class="px-1 sitename">FolioOne</strong> <span>All Rights Reserved<br></span></p>
+      </div>
+      <div class="social-links d-flex justify-content-center">
+        <a href=""><i class="bi bi-twitter-x"></i></a>
+        <a href=""><i class="bi bi-facebook"></i></a>
+        <a href=""><i class="bi bi-instagram"></i></a>
+        <a href=""><i class="bi bi-linkedin"></i></a>
+      </div>
+      <div class="credits">
+        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a> | <a href="https://bootstrapmade.com/tools/">DevTools</a>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/typed.js/typed.umd.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+  <!-- 12 LD: Custom JS File -->
+  <script src="assets/js/custom.js"></script>
+
+</body>
+
+</html>

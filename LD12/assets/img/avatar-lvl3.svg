@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#4f46e5"/>
+    </linearGradient>
+  </defs>
+  <!-- Foninis apskritimas (3 lygis - Specialistas) -->
+  <circle cx="100" cy="100" r="96" fill="url(#bg3)" stroke="#818cf8" stroke-width="5"/>
+  <!-- Švarkas ir marškiniai su kaklaraiščiu -->
+  <path d="M38 192 C38 145 66 130 100 130 C134 130 162 145 162 192 Z" fill="#1e293b"/>
+  <polygon points="84,132 100,164 116,132" fill="#f8fafc"/>
+  <polygon points="96,136 104,136 106,162 100,170 94,162" fill="#38bdf8"/>
+  <!-- Ausinių lankelis (3 lygio aksesuaras) -->
+  <path d="M52 88 C52 24 148 24 148 88" stroke="#38bdf8" stroke-width="6" fill="none"/>
+  <!-- Kaklas -->
+  <rect x="86" y="114" width="28" height="24" rx="10" fill="#f1c29b"/>
+  <!-- Ausinės ant ausų -->
+  <rect x="46" y="78" width="14" height="30" rx="7" fill="#0ea5e9" stroke="#e0f2fe" stroke-width="2"/>
+  <rect x="140" y="78" width="14" height="30" rx="7" fill="#0ea5e9" stroke="#e0f2fe" stroke-width="2"/>
+  <!-- Veidas -->
+  <ellipse cx="100" cy="88" rx="44" ry="48" fill="#fbd3b0"/>
+  <!-- Plaukai -->
+  <path d="M55 82 C55 44 76 34 100 34 C126 34 145 46 145 82 C138 66 122 56 100 56 C78 56 62 66 55 82 Z" fill="#1e1b18"/>
+  <!-- Akys -->
+  <circle cx="83" cy="88" r="5" fill="#1e293b"/>
+  <circle cx="117" cy="88" r="5" fill="#1e293b"/>
+  <circle cx="84.5" cy="86.5" r="1.5" fill="#ffffff"/>
+  <circle cx="118.5" cy="86.5" r="1.5" fill="#ffffff"/>
+  <!-- Žydri kibernetiniai akiniai -->
+  <rect x="67" y="78" width="29" height="20" rx="6" fill="rgba(56,189,248,0.28)" stroke="#38bdf8" stroke-width="3"/>
+  <rect x="104" y="78" width="29" height="20" rx="6" fill="rgba(56,189,248,0.28)" stroke="#38bdf8" stroke-width="3"/>
+  <line x1="96" y1="88" x2="104" y2="88" stroke="#38bdf8" stroke-width="3"/>
+  <!-- Pasitikinti šypsena -->
+  <path d="M84 109 Q100 124 116 109" stroke="#7c3f2c" stroke-width="3.5" fill="#ffffff" stroke-linecap="round"/>
+  <!-- Lygio ženklelis -->
+  <rect x="66" y="160" width="68" height="22" rx="11" fill="#312e81" stroke="#a5b4fc" stroke-width="1.5"/>
+  <text x="100" y="175" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#e0e7ff" text-anchor="middle">LVL 3</text>
+</svg>
